@@ -32,7 +32,7 @@
     "devDependencies": {
         "@types/ssh2-sftp-client": "^9.0.3",
         "@vitejs/plugin-vue": "^5.0.4",
-        "electron": "30.0.1",
+        "electron": "35.7.5",
         "electron-builder": "^24.13.3",
         "pinia": "^2.1.7",
         "postcss-color-mod-function": "^3.0.3",
